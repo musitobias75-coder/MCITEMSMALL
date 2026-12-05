@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "itemsize",
+  "version": "${version}",
+  "name": "Item Size",
+  "description": "Stelle die Größe der Items in deiner Hand ein. Menü mit der Taste Ä.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.itemsize.ItemSizeMod"]
+  },
+  "mixins": ["itemsize.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
